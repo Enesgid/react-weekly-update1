@@ -1,7 +1,6 @@
 import { useState } from "react";
-import Items from "./items";
 function Codes() {
-    const[item ,setItem] = useState('fish');
+    const[item ,setItem] = useState('');
     const [list ,setList] = useState([])
 
     function addChange(e) {
@@ -23,7 +22,9 @@ function Codes() {
                 <h1>To-Do List</h1>
             </div>
             <div className="form">
-                <input type="text" value={item} onChange={addChange} /> <span onClick={addItems}>Add</span>
+                <input type="text" value={item} onChange={addChange} 
+                    placeholder="what will you be doing"
+                /> <span onClick={addItems}>Add</span>
 
                 <ol>
                     {list.map((listItem)=>{
