@@ -1,0 +1,48 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: aquamarine;
+
+}
+.container{
+  display: grid;
+  justify-content: center;
+  font-size: 32px;
+  text-align: center;
+
+}
+h1{
+  color: brown;
+  font-size: 1.5em;
+}
+p{
+  font-size:0.5em
+}
+span{
+  background-color: greenyellow;
+  border-radius: 0.2em;
+  cursor: pointer;
+}
+ul{
+  list-style-type: lower-latin;
+  text-align: left;
+  margin-left: 0.3em;
+}
+button{
+  padding: 8px;
+  border: none;
+  margin-top: 4px;
+  background-color: rgb(9, 132, 227);
+  font-size: 1.5rem;
+  color: white;
+  border-radius: 12px;
+}
+input{
+  padding: 0.5em;
+  margin: 1em;
+  border-radius: 0.6em;
+}
+
